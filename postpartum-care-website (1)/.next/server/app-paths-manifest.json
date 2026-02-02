@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/baby-care/page": "app/baby-care/page.js",
+  "/mental-health/page": "app/mental-health/page.js",
+  "/mothers-health/page": "app/mothers-health/page.js",
+  "/community/page": "app/community/page.js"
+}
